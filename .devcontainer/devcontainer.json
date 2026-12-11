@@ -1,0 +1,8 @@
+{
+  "name": "Browserbase Research",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "containerEnv": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "postCreateCommand": "python3 -m unittest discover -s tests -v"
+}
