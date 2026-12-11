@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "browserbase-plugin",
+  "version": "0.2.0",
+  "description": "Use Browserbase to ask Gemini, research public questions with Gemini or Perplexity, recover runs, and verify citations.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Browserbase Research",
+        "shortDescription": "Research with Browserbase"
+      }
+    }
+  }
+}
